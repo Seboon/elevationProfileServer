@@ -1,0 +1,65 @@
+ElevationProfile
+================
+
+*Version française :* `documentation en français <../fr/index.html>`_
+
+**ElevationProfile** is a **QGIS Server** plugin computing **elevation profiles** along a
+line, from the elevation layers of a QGIS project and from the worldwide **Copernicus
+GLO-30** model, read online.
+
+It adds a ``PROFILE`` service to QGIS Server, with two requests:
+
+* **GetElevationLayers**: the elevation layers of the project the user may read, with their
+  profile symbology;
+* **GetElevationProfile**: the profile of one or several layers along a polyline, all
+  sampled at the same points.
+
+The plugin:
+
+* uses the **elevation properties** of the layers set in QGIS Desktop (band, Z scale and
+  offset, profile representation and colours);
+* follows the **layer rights** of QGIS Server (e.g. those of Lizmap) and the layers excluded
+  from the WMS publication;
+* works with **QGIS Server 3.34 to 4.x** (Qt5 and Qt6).
+
+It is a server plugin: it adds nothing to QGIS Desktop. It was written for **Lizmap Web
+Client**, but any WebGIS built on QGIS Server can use it.
+
+Where to start?
+---------------
+
+* Install the plugin: :doc:`installation`.
+* Prepare a QGIS project: :doc:`qgis_project`.
+* Use it with Lizmap: :doc:`lizmap`.
+* Use it with another application: :doc:`webgis`.
+* The details of the requests and answers: :doc:`api`.
+
+.. toctree::
+   :caption: Getting started
+   :hidden:
+
+   installation
+   qgis_project
+   configuration
+
+.. toctree::
+   :caption: Usage
+   :hidden:
+
+   lizmap
+   webgis
+   api
+
+.. toctree::
+   :caption: Going further
+   :hidden:
+
+   security
+   copernicus
+
+.. toctree::
+   :caption: Help
+   :hidden:
+
+   faq
+   changelog

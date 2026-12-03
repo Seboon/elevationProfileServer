@@ -8,6 +8,8 @@ It exposes a dedicated `PROFILE` service with two operations:
 - **GetElevationLayers** — List the elevation layers of the project.
 - **GetElevationProfile** — Profile of one or several elevation layers along a polyline.
 
+**Documentation (French / English): https://seboon.github.io/elevationProfile/**
+
 It is a standard QGIS Server plugin, usable by any WebGIS built on QGIS Server. It was
 primarily developed for **Lizmap Web Client**, where it feeds the elevation profile of the
 measure tools.
@@ -16,8 +18,9 @@ measure tools.
 > relay these requests to QGIS Server and has no elevation profile panel that uses them.
 > Both are provided by the fork
 > [Seboon/lizmap-web-client](https://github.com/Seboon/lizmap-web-client) (branch
-> `fork-3.9.11`). With the official Lizmap, the plugin answers but nothing calls it (see
-> [Use with Lizmap](#use-with-lizmap)).
+> `fork-3.9.11`), or, for the official Lizmap 3.9 / 3.10, by the module
+> [lizmap-elevationprofile-module](https://github.com/Seboon/lizmap-elevationprofile-module)
+> (see [Use with Lizmap](#use-with-lizmap)).
 
 ---
 
@@ -187,8 +190,11 @@ Server like `GetStyles`.
   `WMSRequest.php`) and provides the profile panel of the *Measure* menu
   (`assets/src/modules/measures/ElevationProfile.js`): several superposed curves,
   symbology and colours from QGIS, Copernicus.
-- **Official Lizmap Web Client**: its proxy answers *request not supported* to these two
-  requests, and it has no profile panel. The plugin can be installed, but it is not used.
+- **Official Lizmap Web Client 3.9 / 3.10**: its proxy answers *request not supported* to
+  these two requests, and it has no profile panel. Install the module
+  [lizmap-elevationprofile-module](https://github.com/Seboon/lizmap-elevationprofile-module):
+  it relays the requests (with the same checks as the map) and adds the profile tool of the
+  fork in the bottom dock.
 
 ### Security: go through Lizmap, keep QGIS Server private
 
@@ -323,6 +329,19 @@ with a JSON body:
 
 ```json
 {"status": "fail", "request_id": "...", "message": "human-readable reason"}
+```
+
+---
+
+## Documentation
+
+The documentation is in `help/` (Sphinx, French and English), published on GitHub Pages by
+`.github/workflows/docs.yml`. To build it locally:
+
+```bash
+pip install -r help/requirements.txt
+python -m sphinx -b html help/source/fr help/build/html/fr
+python -m sphinx -b html help/source/en help/build/html/en
 ```
 
 ---
