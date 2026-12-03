@@ -29,4 +29,3 @@ changelog=
 deprecated=False
 
 server=True
-supportsQt6=True
