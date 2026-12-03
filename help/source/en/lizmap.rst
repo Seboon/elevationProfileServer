@@ -17,7 +17,24 @@ WMTS, the requests can be sent with ``SERVICE=WMS``: the filter of the plugin re
 into ``SERVICE=PROFILE`` on the QGIS Server side (only ``GetElevationLayers`` and
 ``GetElevationProfile``).
 
-There are three ways to get the profile tool in Lizmap.
+What to install depends on your Lizmap:
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 25 45
+
+   * - Your Lizmap
+     - On QGIS Server
+     - In Lizmap
+   * - The fork Seboon/lizmap-web-client
+     - this plugin
+     - nothing: the profile tool is built into the fork (*Measure* menu). The module is
+       **not needed**.
+   * - Official Lizmap Web Client 3.9 / 3.10
+     - this plugin
+     - the ``lizmap-elevationprofile-module`` module (profile tool in the bottom dock).
+
+Do not install the module in the fork: you would get two profile tools.
 
 The fork Seboon/lizmap-web-client
 ---------------------------------

@@ -6,7 +6,11 @@ qgisMinimumVersion=3.34
 qgisMaximumVersion=4.99
 author=Sébastien Poudroux - Kheper 3D
 email=sebastien.poudroux@kheper3d.com
-about=Provides a PROFILE service for QGIS Server to list the elevation layers of a project (as declared in their QGIS elevation properties) and to compute the profile of one or several of them along a line, plus an online Copernicus DEM GLO-30 source. Usable with any QGIS Server-based WebGIS. Developed primarily for Lizmap Web Client: with the official Lizmap 3.9 / 3.10, install the module https://github.com/Seboon/lizmap-elevationprofile-module (relay of the requests and profile tool); the fork https://github.com/Seboon/lizmap-web-client has the tool built in. Documentation: https://seboon.github.io/elevationProfile/
+about=QGIS Server plugin adding a PROFILE service with two requests: GetElevationLayers lists the elevation layers of a project (as declared in their QGIS elevation properties) and GetElevationProfile computes their elevation profile along a line, plus the online Copernicus DEM GLO-30. Layer rights of QGIS Server (e.g. Lizmap) apply. Usable by any WebGIS based on QGIS Server.
+    With Lizmap Web Client, the plugin alone shows nothing: a profile tool is needed in Lizmap.
+    - With the Lizmap fork https://github.com/Seboon/lizmap-web-client: install only this plugin. The profile tool is built into the fork (Measure menu); the Lizmap module below is NOT needed.
+    - With the official Lizmap Web Client 3.9 / 3.10: install this plugin AND the Lizmap module https://github.com/Seboon/lizmap-elevationprofile-module (profile tool in the bottom dock).
+    Documentation (French / English): https://seboon.github.io/elevationProfile/
 tracker=https://github.com/Seboon/elevationProfile/issues
 repository=https://github.com/Seboon/elevationProfile
 homepage=https://seboon.github.io/elevationProfile/

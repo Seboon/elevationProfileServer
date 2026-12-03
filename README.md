@@ -14,13 +14,15 @@ It is a standard QGIS Server plugin, usable by any WebGIS built on QGIS Server. 
 primarily developed for **Lizmap Web Client**, where it feeds the elevation profile of the
 measure tools.
 
-> **Lizmap users: this plugin alone is not enough.** The official Lizmap Web Client does not
-> relay these requests to QGIS Server and has no elevation profile panel that uses them.
-> Both are provided by the fork
-> [Seboon/lizmap-web-client](https://github.com/Seboon/lizmap-web-client) (branch
-> `fork-3.9.11`), or, for the official Lizmap 3.9 / 3.10, by the module
-> [lizmap-elevationprofile-module](https://github.com/Seboon/lizmap-elevationprofile-module)
-> (see [Use with Lizmap](#use-with-lizmap)).
+> **Lizmap users: what to install**
+>
+> | Your Lizmap | Install on QGIS Server | Install in Lizmap |
+> |---|---|---|
+> | Fork [Seboon/lizmap-web-client](https://github.com/Seboon/lizmap-web-client) | this plugin | nothing: the profile tool is built into the fork (*Measure* menu); the module is **not** needed |
+> | Official Lizmap Web Client 3.9 / 3.10 | this plugin | the module [lizmap-elevationprofile-module](https://github.com/Seboon/lizmap-elevationprofile-module) (profile tool in the bottom dock) |
+>
+> With the official Lizmap, the plugin alone shows nothing: Lizmap neither relays its requests nor
+> has a profile tool. See [Use with Lizmap](#use-with-lizmap).
 
 ---
 
