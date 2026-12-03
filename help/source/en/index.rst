@@ -35,12 +35,10 @@ Where to start?
 ---------------
 
 * What the tool brings: :doc:`why`.
-* What the tool brings: :doc:`why`.
 * Install the plugin: :doc:`installation`.
 * Prepare a QGIS project: :doc:`qgis_project`.
 * Use it with Lizmap: :doc:`lizmap`.
 * Use it with another application: :doc:`webgis`.
-* Using the profile tool: :doc:`quickstart`, :doc:`panel`, :doc:`graph`, :doc:`lines`.
 * Using the profile tool: :doc:`quickstart`, :doc:`panel`, :doc:`graph`, :doc:`lines`.
 * The details of the requests and answers: :doc:`api`.
 

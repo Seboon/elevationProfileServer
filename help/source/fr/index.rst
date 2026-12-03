@@ -36,12 +36,10 @@ Par où commencer ?
 ------------------
 
 * Ce que l'outil apporte : :doc:`why`.
-* Ce que l'outil apporte : :doc:`why`.
 * Installer le plugin : :doc:`installation`.
 * Préparer un projet QGIS : :doc:`qgis_project`.
 * L'utiliser avec Lizmap : :doc:`lizmap`.
 * L'utiliser avec une autre application : :doc:`webgis`.
-* Utiliser l'outil de profil : :doc:`quickstart`, :doc:`panel`, :doc:`graph`, :doc:`lines`.
 * Utiliser l'outil de profil : :doc:`quickstart`, :doc:`panel`, :doc:`graph`, :doc:`lines`.
 * Le détail des requêtes et des réponses : :doc:`api`.
 

@@ -98,6 +98,9 @@ for lang in ("fr", "en"):
     p = f"{P}/{lang}/index.rst"
     s = open(p, encoding="utf-8").read()
     s = re.sub(r"(Pourquoi ce plugin \?|Why this plugin\?)\n-+\n.*?(?=(Par où commencer|Where to start))", "", s, count=1, flags=re.S)
+    if ":doc:`why`" in s:
+        open(p, "w", encoding="utf-8").write(s)
+        continue
     if lang == "fr":
         s = s.replace("* Installer le plugin : :doc:`installation`.", "* Ce que l'outil apporte : :doc:`why`.\n* Installer le plugin : :doc:`installation`.")
         s = s.replace("* Le détail des requêtes et des réponses : :doc:`api`.", "* Utiliser l'outil de profil : :doc:`quickstart`, :doc:`panel`, :doc:`graph`, :doc:`lines`.\n* Le détail des requêtes et des réponses : :doc:`api`.")
