@@ -1,0 +1,28 @@
+[general]
+name=ElevationProfile
+description=QGIS Server plugin computing elevation profiles from the elevation layers of a project and from Copernicus DEM GLO-30.
+version=1.0.0
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+author=Sébastien Poudroux - Kheper 3D
+email=sebastien.poudroux@kheper3d.com
+about=Provides a PROFILE service for QGIS Server to list the elevation layers of a project (as declared in their QGIS elevation properties) and to compute the profile of one or several of them along a line, plus an online Copernicus DEM GLO-30 source. Usable with any QGIS Server-based WebGIS. Developed primarily for Lizmap Web Client: with Lizmap, it requires the fork https://github.com/Seboon/lizmap-web-client, as the official Lizmap Web Client does not relay these requests and has no profile panel.
+tracker=https://github.com/Seboon/elevationProfile/issues
+repository=https://github.com/Seboon/elevationProfile
+homepage=https://github.com/Seboon/elevationProfile
+category=Server
+icon=icon.png
+experimental=False
+changelog=
+    1.0.0
+    - First public release, compatible with QGIS 3.34 to 4.x (Qt5 and Qt6)
+    - PROFILE service: GetElevationLayers and GetElevationProfile
+    - Elevation layers are the rasters declared as elevation surfaces in their QGIS elevation properties (band, Z scale, Z offset, profile symbology and colours), listed in the layer tree order with their groups
+    - Multi-layer profiles (LAYERS=id,id,...) sampled at the same points, SAMPLES parameter, optional CRS, distances along the line in metres (ellipsoidal in geographic CRS and EPSG:3857)
+    - Layer access control through QGIS Server access control filters (e.g. lizmap_server); layers excluded from the WMS publication of the project are never exposed
+    - Online source: Copernicus DEM GLO-30 (configurable, can be disabled), with a disk cache shared by all the QGIS Server processes (ELEVATIONPROFILE_COPERNICUS_CACHE_DIR, ELEVATIONPROFILE_COPERNICUS_CACHE_MB)
+    - Simple request format (LAYER=name) also supported
+deprecated=False
+
+server=True
+supportsQt6=True
