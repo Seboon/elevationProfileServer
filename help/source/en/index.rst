@@ -61,15 +61,6 @@ Where to start?
    lines
 
 .. toctree::
-   :caption: The profile tool
-   :hidden:
-
-   quickstart
-   panel
-   graph
-   lines
-
-.. toctree::
    :caption: Usage
    :hidden:
 

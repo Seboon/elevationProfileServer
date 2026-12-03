@@ -23,6 +23,12 @@ The elevation layers
   hidden in the legend of the map.
 * **Online sources**: Copernicus GLO-30, if QGIS Server offers it.
 
+.. figure:: ../_static/img/t_copernicus_en.png
+   :alt: Copernicus
+   :width: 100%
+
+   Copernicus GLO-30 checked besides the project DEMs: its curve (30 m resolution) is added to the graph, with its attribution below.
+
 When the tool opens, the checked layers are those set to :guilabel:`Show by default in
 elevation profile plots` in QGIS; Copernicus is checked only if the project has no elevation
 layer.
@@ -36,10 +42,10 @@ Checking and unchecking
   layers are checked.
 
 .. figure:: ../_static/img/t_tree_en.png
-   :alt: The DSM unchecked
+   :alt: Tabo_DEM unchecked
    :width: 100%
 
-   The DSM unchecked: the LiDAR 2024 and Relief groups are half-checked, and its curve leaves the graph.
+   Tabo_DEM unchecked: the Rasters group is half-checked, and its curve leaves the graph.
 
 Computing
 ^^^^^^^^^
@@ -49,10 +55,10 @@ layers are shown first; the online sources, slower, are then added to the same g
 same points.
 
 .. figure:: ../_static/img/t_loading_en.png
-   :alt: The project layers are already drawn; the spinner still turns next to Copernicus
+   :alt: The spinner turns next to Copernicus while its profile is computed
    :width: 100%
 
-   The project layers are already drawn; the spinner still turns next to Copernicus.
+   The spinner turns next to Copernicus while its profile is computed.
 
 If no layer is checked, the graph says so:
 

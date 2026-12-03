@@ -89,10 +89,10 @@ Copernicus), a message says so and the line is **deleted after two seconds**, or
 you close the message or start another line.
 
 .. figure:: ../_static/img/t_no_data_en.png
-   :alt: A line drawn at sea
+   :alt: A line drawn outside the DEM
    :width: 100%
 
-   A line drawn at sea: "No elevation data under the line. The line will be removed."
+   A line drawn outside the drone DTM, the only layer checked: "No elevation data under the line. The line will be removed."
 
 The help next to the pointer
 ----------------------------

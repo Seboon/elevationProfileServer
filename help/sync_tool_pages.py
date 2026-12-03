@@ -75,6 +75,11 @@ on the right, the graph (see :doc:`graph`).
  },
 }
 
+MENU = {
+    "fr": (":guilabel:`Mesurer un profil d'élévation` ;\n", "Le fork : menu Mesurer, puis Mesurer un profil d'élévation."),
+    "en": (":guilabel:`Measure Elevation Profile`;\n", "The fork: Measure menu, then Measure Elevation Profile."),
+}
+
 for lang, t in T.items():
     for page in PAGES:
         s = open(f"{M}/{lang}/{page}.rst", encoding="utf-8").read()
@@ -86,6 +91,11 @@ for lang, t in T.items():
             s = re.sub(r"(Pour fermer l'outil|To close the tool).*?\n\n", t["close"] + "\n", s, count=1, flags=re.S)
             title_end = s.index("\n\n") + 2
             s = s[:title_end] + t["note"] + s[title_end:]
+            # screenshot of the fork's Measure menu, under the fork bullet
+            anchor, cap = MENU[lang]
+            fig = (f"\n     .. figure:: ../_static/img/t_menu_{lang}.png\n        :alt: {cap.split(':')[0]}\n"
+                   f"        :width: 60%\n\n        {cap}\n\n")
+            s = s.replace(anchor, anchor + fig, 1)
         if page == "panel":
             s = re.sub(r"(Le panneau s'ouvre en bas de la carte|The panel opens at the bottom of the map).*?\n\n", t["panel_intro"] + "\n", s, count=1, flags=re.S)
         open(f"{P}/{lang}/{page}.rst", "w", encoding="utf-8").write(s)

@@ -8,7 +8,7 @@ de la **ligne active**.
    :alt: Le profil de la ligne active, avec le curseur placé par le survol du graphique
    :width: 100%
 
-   Le profil de la ligne active, avec le curseur placé par le survol du graphique. Données de démonstration.
+   Le profil de la ligne active, avec le curseur placé par le survol du graphique. Site archéologique de Tabo (Soudan) : MNT drone et SRTM.
 
 Les axes
 --------

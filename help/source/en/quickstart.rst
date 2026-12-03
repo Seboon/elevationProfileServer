@@ -13,6 +13,13 @@ First profile
 
    * with the **fork** Seboon/lizmap-web-client: :guilabel:`Measure` menu, arrow next to it,
      then :guilabel:`Measure Elevation Profile`;
+
+     .. figure:: ../_static/img/t_menu_en.png
+        :alt: The fork
+        :width: 60%
+
+        The fork: Measure menu, then Measure Elevation Profile.
+
    * with the **module** for the official Lizmap: :guilabel:`Elevation profile` button of the
      left menu.
 
@@ -35,7 +42,7 @@ First profile
    :alt: The profile of the line drawn
    :width: 100%
 
-   The profile of the line drawn. Demonstration data.
+   The profile of the line drawn, hovered on the graph. Tabo archaeological site (Sudan).
 
 To close the tool, close the profile window (fork) or click the :guilabel:`Elevation profile`
 button again (module): the lines are removed from the map.

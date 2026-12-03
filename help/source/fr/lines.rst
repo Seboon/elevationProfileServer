@@ -90,10 +90,10 @@ Copernicus), un message l'indique et la ligne est **supprimée au bout de deux s
 aussitôt si vous fermez le message ou commencez une autre ligne.
 
 .. figure:: ../_static/img/t_no_data_fr.png
-   :alt: Une ligne tracée en mer 
+   :alt: Une ligne tracée hors du MNT 
    :width: 100%
 
-   Une ligne tracée en mer : « Aucune donnée d'altitude sous le tracé. Le tracé va être supprimé. »
+   Une ligne tracée hors du MNT drone, seule couche cochée : « Aucune donnée d'altitude sous le tracé. Le tracé va être supprimé. »
 
 L'aide au pointeur
 ------------------

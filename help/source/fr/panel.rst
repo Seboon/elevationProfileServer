@@ -23,6 +23,12 @@ Les couches d'altitude
   listées, y compris celles masquées dans la légende de la carte.
 * **Sources en ligne** : Copernicus GLO-30, si QGIS Server le propose.
 
+.. figure:: ../_static/img/t_copernicus_fr.png
+   :alt: Copernicus
+   :width: 100%
+
+   Copernicus GLO-30 coché en plus des MNT du projet : sa courbe (résolution 30 m) s'ajoute au graphique, avec son attribution en dessous.
+
 À l'ouverture, les couches cochées sont celles réglées sur :guilabel:`Afficher par défaut
 dans les graphiques de profil` dans QGIS ; Copernicus est coché seulement si le projet n'a
 pas de couche d'altitude.
@@ -36,10 +42,10 @@ Cocher et décocher
   seulement de ses couches est cochée.
 
 .. figure:: ../_static/img/t_tree_fr.png
-   :alt: Le MNS décoché 
+   :alt: Tabo_DEM décoché 
    :width: 100%
 
-   Le MNS décoché : les groupes LiDAR 2024 et Relief sont à moitié cochés, et sa courbe disparaît du graphique.
+   Tabo_DEM décoché : le groupe Rasters est à moitié coché, et sa courbe disparaît du graphique.
 
 Le calcul
 ^^^^^^^^^
@@ -49,10 +55,10 @@ projet s'affichent d'abord ; les sources en ligne, plus lentes, s'ajoutent ensui
 graphique, aux mêmes points.
 
 .. figure:: ../_static/img/t_loading_fr.png
-   :alt: Les couches du projet sont déjà tracées ; l'indicateur tourne encore à côté de Copernicus
+   :alt: L'indicateur tourne à côté de Copernicus pendant le calcul de son profil
    :width: 100%
 
-   Les couches du projet sont déjà tracées ; l'indicateur tourne encore à côté de Copernicus.
+   L'indicateur tourne à côté de Copernicus pendant le calcul de son profil.
 
 Si aucune couche n'est cochée, le graphique l'indique :
 

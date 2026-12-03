@@ -8,7 +8,7 @@ the **active line**.
    :alt: The profile of the active line, with the cursor set by hovering the graph
    :width: 100%
 
-   The profile of the active line, with the cursor set by hovering the graph. Demonstration data.
+   The profile of the active line, with the cursor set by hovering the graph. Tabo archaeological site (Sudan): drone DTM and SRTM.
 
 The axes
 --------

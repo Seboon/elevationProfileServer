@@ -13,6 +13,13 @@ Premier profil
 
    * avec le **fork** Seboon/lizmap-web-client : menu :guilabel:`Mesurer`, flèche à côté, puis
      :guilabel:`Mesurer un profil d'élévation` ;
+
+     .. figure:: ../_static/img/t_menu_fr.png
+        :alt: Le fork 
+        :width: 60%
+
+        Le fork : menu Mesurer, puis Mesurer un profil d'élévation.
+
    * avec le **module** pour Lizmap officiel : bouton :guilabel:`Profil d'élévation` du menu de
      gauche.
 
@@ -36,7 +43,7 @@ Premier profil
    :alt: Le profil de la ligne tracée
    :width: 100%
 
-   Le profil de la ligne tracée. Données de démonstration.
+   Le profil de la ligne tracée, survolé sur le graphique. Site archéologique de Tabo (Soudan).
 
 Pour fermer l'outil, fermez la fenêtre du profil (fork) ou cliquez de nouveau sur le bouton
 :guilabel:`Profil d'élévation` (module) : les lignes sont retirées de la carte.
