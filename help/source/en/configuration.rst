@@ -58,7 +58,7 @@ Logs
 ----
 
 The messages of the plugin are written in the QGIS Server logs, under the name
-``ElevationProfile``, with the ``X-Request-ID`` header of the request when it is given. Each
+``Elevation Profile Server``, with the ``X-Request-ID`` header of the request when it is given. Each
 Copernicus read is logged with its duration and where its blocks came from, e.g.:
 
 .. code-block:: text

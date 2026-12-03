@@ -43,7 +43,7 @@ def version() -> str:
         QgsMessageLog.logMessage(
             "Error, an UnicodeDecodeError occurred while reading the metadata.txt. Is the locale "
             "correctly set on the server ?",
-            "ElevationProfile", Qgis.MessageLevel.Critical)
+            "Elevation Profile Server", Qgis.MessageLevel.Critical)
         return 'NULL'
     else:
         return config["general"]["version"]
@@ -68,12 +68,12 @@ class ElevationProfileServer:
             reg = server_iface.serviceRegistry()
             reg.registerService(ElevationProfileService(server_iface))
         except Exception as e:
-            self.logger.critical(f'Error loading ElevationProfile service : {e}')
+            self.logger.critical(f'Error loading Elevation Profile Server service : {e}')
             raise
 
         # Add filter
         try:
             server_iface.registerFilter(ElevationProfileFilter(server_iface), 50)
         except Exception as e:
-            self.logger.critical(f'Error loading ElevationProfile filter : {e}')
+            self.logger.critical(f'Error loading Elevation Profile Server filter : {e}')
             raise

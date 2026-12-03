@@ -1,9 +1,9 @@
-ElevationProfile
-================
+Elevation Profile Server
+========================
 
 *Version française :* `documentation en français <../fr/index.html>`_
 
-**ElevationProfile** is a **QGIS Server** plugin computing **elevation profiles** along a
+**Elevation Profile Server** is a **QGIS Server** plugin computing **elevation profiles** along a
 line, from the elevation layers of a QGIS project and from the worldwide **Copernicus
 GLO-30** model, read online.
 

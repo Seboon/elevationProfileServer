@@ -59,7 +59,7 @@ Journaux
 --------
 
 Les messages du plugin sont écrits dans les journaux de QGIS Server, sous le nom
-``ElevationProfile``, avec l'en-tête ``X-Request-ID`` de la requête quand il est fourni.
+``Elevation Profile Server``, avec l'en-tête ``X-Request-ID`` de la requête quand il est fourni.
 Chaque lecture de Copernicus est journalisée avec sa durée et la provenance des blocs, par
 exemple :
 

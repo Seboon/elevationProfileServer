@@ -1,6 +1,6 @@
-"""End-to-end test of the elevationProfile plugin in a real QGIS Server (offscreen).
+"""End-to-end test of the elevationProfileServer plugin in a real QGIS Server (offscreen).
 
-usage: python3 tests/test_plugin.py <parent dir of an elevationProfile folder> <work dir>
+usage: python3 tests/test_plugin.py <parent dir of an elevationProfileServer folder> <work dir>
 (Python of QGIS; the plugin folder is e.g. the content of dist/elevationProfile_<version>.zip)
 """
 import json
@@ -55,8 +55,8 @@ qgs = os.path.join(WORK, 'site.qgs')
 assert project.write(qgs)
 
 server = QgsServer()
-import elevationProfile
-plugin = elevationProfile.serverClassFactory(server.serverInterface())
+import elevationProfileServer
+plugin = elevationProfileServer.serverClassFactory(server.serverInterface())
 
 
 def call(query, method=QgsBufferServerRequest.Method.GetMethod, body=None):

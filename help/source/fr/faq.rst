@@ -6,7 +6,7 @@ Le service PROFILE n'existe pas
 
 QGIS Server répond que le service est inconnu :
 
-* le dossier du plugin doit s'appeler exactement ``elevationProfile`` et se trouver dans le
+* le dossier du plugin doit s'appeler exactement ``elevationProfileServer`` et se trouver dans le
   dossier des plugins de QGIS Server ;
 * QGIS Server doit avoir été redémarré ;
 * les journaux doivent contenir ``Init server version "…"`` ; sinon ils indiquent l'erreur

@@ -32,8 +32,8 @@ def classFactory(iface):
         def initGui(self):
             QMessageBox.warning(
                 self.iface.mainWindow(),
-                'ElevationProfile plugin',
-                'ElevationProfile is plugin for QGIS Server. There is nothing in QGIS Desktop.',
+                'Elevation Profile Server plugin',
+                'Elevation Profile Server is plugin for QGIS Server. There is nothing in QGIS Desktop.',
             )
 
         def unload(self):

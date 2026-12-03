@@ -7,7 +7,7 @@ _here = os.path.dirname(os.path.abspath(__file__))
 _metadata = configparser.ConfigParser(interpolation=None)
 _metadata.read(os.path.join(_here, "..", "..", "metadata.txt"), encoding="utf-8")
 
-project = "ElevationProfile - QGIS Server plugin"
+project = "Elevation Profile Server - QGIS Server plugin"
 author = "Sébastien Poudroux / Kheper 3D"
 copyright = "2026, Sébastien Poudroux / Kheper 3D"
 release = _metadata.get("general", "version", fallback="1.0")

@@ -21,7 +21,7 @@ plugin folder of QGIS Server:
    cd /path/to/the/qgis-server/plugins
    qgis-plugin-manager init
    qgis-plugin-manager update
-   qgis-plugin-manager install elevationProfile
+   qgis-plugin-manager install "Elevation Profile Server"
 
 The plugin manager of QGIS Desktop is of no use here: it installs QGIS Desktop plugins, not
 server ones.
@@ -31,9 +31,9 @@ From a ZIP file
 
 #. Download the ZIP file of the latest version (*Releases* page of the GitHub repository, or
    plugins.qgis.org).
-#. Unzip it into the plugin folder of QGIS Server: you get an ``elevationProfile`` folder.
+#. Unzip it into the plugin folder of QGIS Server: you get an ``elevationProfileServer`` folder.
 
-The folder must be named exactly ``elevationProfile``. Keep only one copy: two copies of the
+The folder must be named exactly ``elevationProfileServer``. Keep only one copy: two copies of the
 plugin would declare the ``PROFILE`` service twice.
 
 Plugin folder
@@ -65,5 +65,5 @@ The answer is the list of the elevation layers, in JSON.
 Updating
 --------
 
-``qgis-plugin-manager upgrade``, or replace the ``elevationProfile`` folder with the one of
+``qgis-plugin-manager upgrade``, or replace the ``elevationProfileServer`` folder with the one of
 the new version, then restart QGIS Server.

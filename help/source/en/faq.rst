@@ -6,7 +6,7 @@ The PROFILE service does not exist
 
 QGIS Server answers that the service is unknown:
 
-* the plugin folder must be named exactly ``elevationProfile`` and be in the plugin folder of
+* the plugin folder must be named exactly ``elevationProfileServer`` and be in the plugin folder of
   QGIS Server;
 * QGIS Server must have been restarted;
 * the logs must show ``Init server version "…"``; otherwise they give the loading error.

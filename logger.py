@@ -29,7 +29,7 @@ DEBUG = False
 class Logger:
 
     def __init__(self):
-        self.plugin = 'ElevationProfile'
+        self.plugin = 'Elevation Profile Server'
 
     def debug(self, message):
         if not DEBUG:

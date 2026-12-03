@@ -1,5 +1,5 @@
 [general]
-name=ElevationProfile
+name=Elevation Profile Server
 description=QGIS Server plugin computing elevation profiles from the elevation layers of a project and from Copernicus DEM GLO-30.
 version=1.0.0
 qgisMinimumVersion=3.34
@@ -10,10 +10,10 @@ about=QGIS Server plugin adding a PROFILE service with two requests: GetElevatio
     With Lizmap Web Client, the plugin alone shows nothing: a profile tool is needed in Lizmap.
     - With the Lizmap fork https://github.com/Seboon/lizmap-web-client: install only this plugin. The profile tool is built into the fork (Measure menu); the Lizmap module below is NOT needed.
     - With the official Lizmap Web Client 3.9 / 3.10: install this plugin AND the Lizmap module https://github.com/Seboon/lizmap-elevationprofile-module (profile tool in the bottom dock).
-    Documentation (French / English): https://seboon.github.io/elevationProfile/
-tracker=https://github.com/Seboon/elevationProfile/issues
-repository=https://github.com/Seboon/elevationProfile
-homepage=https://seboon.github.io/elevationProfile/
+    Documentation (French / English): https://seboon.github.io/elevationProfileServer/
+tracker=https://github.com/Seboon/elevationProfileServer/issues
+repository=https://github.com/Seboon/elevationProfileServer
+homepage=https://seboon.github.io/elevationProfileServer/
 category=Server
 icon=icon.png
 experimental=False

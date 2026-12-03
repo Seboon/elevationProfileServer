@@ -21,7 +21,7 @@ le dossier des plugins de QGIS Server :
    cd /chemin/des/plugins/de/qgis-server
    qgis-plugin-manager init
    qgis-plugin-manager update
-   qgis-plugin-manager install elevationProfile
+   qgis-plugin-manager install "Elevation Profile Server"
 
 Le gestionnaire d'extensions de QGIS Desktop ne sert pas ici : il installe les plugins de
 QGIS Desktop, pas ceux du serveur.
@@ -32,9 +32,9 @@ Depuis un fichier ZIP
 #. Téléchargez le fichier ZIP de la dernière version (page *Releases* du dépôt GitHub, ou
    plugins.qgis.org).
 #. Décompressez-le dans le dossier des plugins de QGIS Server : vous obtenez un dossier
-   ``elevationProfile``.
+   ``elevationProfileServer``.
 
-Le dossier doit s'appeler exactement ``elevationProfile``. N'en gardez qu'un exemplaire :
+Le dossier doit s'appeler exactement ``elevationProfileServer``. N'en gardez qu'un exemplaire :
 deux copies du plugin déclareraient deux fois le service ``PROFILE``.
 
 Dossier des plugins
@@ -67,5 +67,5 @@ La réponse est la liste des couches d'altitude, au format JSON.
 Mettre à jour
 -------------
 
-``qgis-plugin-manager upgrade``, ou remplacez le dossier ``elevationProfile`` par celui de
+``qgis-plugin-manager upgrade``, ou remplacez le dossier ``elevationProfileServer`` par celui de
 la nouvelle version, puis redémarrez QGIS Server.

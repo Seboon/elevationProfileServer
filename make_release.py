@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# ElevationProfile - Copyright (C) 2026 Sébastien Poudroux / Kheper 3D - GPL v2 or later
+# Elevation Profile Server - Copyright (C) 2026 Sébastien Poudroux / Kheper 3D - GPL v2 or later
 """
 Build the package for the official QGIS plugin repository (plugins.qgis.org):
 dist/elevationProfile_<version>.zip, containing only the files the plugin needs.
@@ -14,7 +14,7 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # Folder name inside the zip = plugin id on plugins.qgis.org
-PACKAGE = "elevationProfile"
+PACKAGE = "elevationProfileServer"
 # Files shipped in the zip (everything else stays in the code repository only)
 FILES = ["__init__.py", "server.py", "service.py", "filter.py", "elevation.py",
          "copernicus.py", "logger.py", "metadata.txt", "icon.png", "LICENSE", "README.md"]

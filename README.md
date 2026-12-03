@@ -1,6 +1,6 @@
-# ElevationProfile – QGIS Server Plugin
+# Elevation Profile Server – QGIS Server Plugin
 
-**ElevationProfile** is a QGIS Server plugin that computes elevation profiles along a
+**Elevation Profile Server** is a QGIS Server plugin that computes elevation profiles along a
 line, from the elevation layers of a QGIS project and from an online global elevation
 model (Copernicus GLO-30).
 It exposes a dedicated `PROFILE` service with two operations:
@@ -8,7 +8,7 @@ It exposes a dedicated `PROFILE` service with two operations:
 - **GetElevationLayers** — List the elevation layers of the project.
 - **GetElevationProfile** — Profile of one or several elevation layers along a polyline.
 
-**Documentation (French / English): https://seboon.github.io/elevationProfile/**
+**Documentation (French / English): https://seboon.github.io/elevationProfileServer/**
 
 It is a standard QGIS Server plugin, usable by any WebGIS built on QGIS Server. It was
 primarily developed for **Lizmap Web Client**, where it feeds the elevation profile of the
@@ -109,7 +109,7 @@ Environment variables of QGIS Server (or py-qgis-server):
 Copy the plugin directory into:
 
 ```text
-<qgis_server_plugins_path>/elevationProfile/
+<qgis_server_plugins_path>/elevationProfileServer/
 ```
 
 It contains `__init__.py`, `server.py`, `service.py`, `filter.py`, `elevation.py`,
@@ -125,7 +125,7 @@ The plugin is also available in the official QGIS plugin repository, so it can b
 installed with [qgis-plugin-manager](https://github.com/3liz/qgis-plugin-manager):
 
 ```bash
-qgis-plugin-manager install elevationProfile
+qgis-plugin-manager install "Elevation Profile Server"
 ```
 
 ---

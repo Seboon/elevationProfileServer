@@ -1,5 +1,5 @@
-# Publish the ElevationProfile documentation (French + English) on GitHub Pages:
-# https://seboon.github.io/elevationProfile/
+# Publish the Elevation Profile Server documentation (French + English) on GitHub Pages:
+# https://seboon.github.io/elevationProfileServer/
 # One-time setup in the repository: Settings > Pages > Source: "GitHub Actions".
 name: Documentation
 

@@ -39,7 +39,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     env:
-      PACKAGE: elevationProfile
+      PACKAGE: elevationProfileServer
       TAG: ${{ github.event.release.tag_name || inputs.tag }}
       UPLOAD: ${{ github.event_name == 'release' || inputs.upload }}
     steps:

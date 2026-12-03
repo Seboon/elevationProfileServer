@@ -67,7 +67,7 @@ class ElevationProfileError(Exception):
         self.msg = msg
         self.code = code
         self.request_id = request_id
-        Logger().critical(f"ElevationProfile request error {code}, X-Request-ID {request_id}: {msg}")
+        Logger().critical(f"Elevation Profile Server request error {code}, X-Request-ID {request_id}: {msg}")
 
     def format_response(self, response: QgsServerResponse) -> None:
         """ Format error response
@@ -133,7 +133,7 @@ class ElevationProfileService(QgsService):
             err.format_response(response)
         except Exception:
             self.logger.critical(f"Unhandled exception:\n{traceback.format_exc()}, X-Request-ID {request_id}")
-            err = ElevationProfileError(500, "Internal 'ElevationProfile' service error", request_id)
+            err = ElevationProfileError(500, "Internal 'Elevation Profile Server' service error", request_id)
             err.format_response(response)
 
     @staticmethod
@@ -250,7 +250,7 @@ class ElevationProfileService(QgsService):
 
         except Exception:
             self.logger.critical(f"Unhandled exception:\n{traceback.format_exc()}")
-            raise ElevationProfileError(500, "Internal 'ElevationProfile' service error", request_id)
+            raise ElevationProfileError(500, "Internal 'Elevation Profile Server' service error", request_id)
 
         write_json_response({'result': bool(layers), 'layers': layers}, response)
 
@@ -396,7 +396,7 @@ class ElevationProfileService(QgsService):
             raise
         except Exception:
             self.logger.critical(f"Unhandled exception:\n{traceback.format_exc()}")
-            raise ElevationProfileError(500, "Internal 'ElevationProfile' service error", request_id)
+            raise ElevationProfileError(500, "Internal 'Elevation Profile Server' service error", request_id)
 
         coords = [[p.x(), p.y()] for p in points]
 
