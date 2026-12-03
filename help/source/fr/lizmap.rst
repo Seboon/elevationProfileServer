@@ -6,6 +6,12 @@ rester privé, et seul Lizmap sait qui est l'utilisateur (il l'indique à QGIS S
 en-têtes ``X-Lizmap-User`` et ``X-Lizmap-User-Groups``, que le plugin ``lizmap_server``
 utilise pour les droits des couches). Les requêtes du profil passent donc par Lizmap.
 
+.. figure:: ../_static/img/architecture_lizmap_fr.png
+   :alt: Le trajet des requêtes : le navigateur n'interroge jamais QGIS Server directement
+   :width: 100%
+
+   Le trajet des requêtes : le navigateur n'interroge jamais QGIS Server directement.
+
 Pour que le plugin passe par le proxy de Lizmap, qui ne relaie que WMS, WFS et WMTS, les
 requêtes peuvent être envoyées avec ``SERVICE=WMS`` : le filtre du plugin les renomme en
 ``SERVICE=PROFILE`` côté QGIS Server (seulement ``GetElevationLayers`` et
@@ -30,6 +36,12 @@ Le module `lizmap-elevationprofile-module
 (``index.php/elevationprofile/service``), avec les mêmes contrôles que la carte : accès au
 projet et identité de l'utilisateur. Voir sa
 `documentation <https://seboon.github.io/lizmap-elevationprofile-module/>`_.
+
+.. figure:: ../_static/img/lizmap_tool_fr.png
+   :alt: L'outil de profil dans Lizmap (module ou fork)
+   :width: 100%
+
+   L'outil de profil dans Lizmap (module ou fork). Données de démonstration.
 
 Votre propre code
 -----------------

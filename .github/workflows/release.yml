@@ -15,7 +15,8 @@
 #     name QGIS_PLUGIN_TOKEN, value: the token.
 # Without the secret, the upload to plugins.qgis.org is skipped.
 #
-# The release tag must be the version of metadata.txt (e.g. 1.0.0 or v1.0.0).
+# The release tag must be the version of metadata.txt, preferably without "v" (e.g. 1.0.0):
+# the Lizmap administration then links the plugin version to releases/tag/<version>.
 name: Release
 
 on:

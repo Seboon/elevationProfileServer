@@ -22,6 +22,12 @@ Desktop, avec les mêmes réglages que l'outil de profil de QGIS :
 
 #. Enregistrez le projet.
 
+.. figure:: ../_static/img/symbology_fr.png
+   :alt: Les trois représentations de QGIS : ligne, remplissage dessous, remplissage dessus
+   :width: 100%
+
+   Les trois représentations de QGIS : ligne, remplissage dessous, remplissage dessus.
+
 Seules les couches raster sont prises en charge pour l'instant. Les autres modes
 d'élévation des rasters (plages d'altitude par bande, par exemple) sont ignorés.
 

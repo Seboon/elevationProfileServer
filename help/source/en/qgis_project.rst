@@ -21,6 +21,12 @@ the same settings as the QGIS profile tool:
 
 #. Save the project.
 
+.. figure:: ../_static/img/symbology_en.png
+   :alt: The three QGIS representations: line, fill below, fill above
+   :width: 100%
+
+   The three QGIS representations: line, fill below, fill above.
+
 Only raster layers are supported for now. The other elevation modes of rasters (elevation
 ranges per band, for instance) are ignored.
 

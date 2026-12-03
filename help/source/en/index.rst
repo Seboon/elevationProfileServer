@@ -14,6 +14,12 @@ It adds a ``PROFILE`` service to QGIS Server, with two requests:
 * **GetElevationProfile**: the profile of one or several layers along a polyline, all
   sampled at the same points.
 
+.. figure:: ../_static/img/architecture_full_en.png
+   :alt: The PROFILE service in QGIS Server, called by Lizmap or by another application
+   :width: 100%
+
+   The PROFILE service in QGIS Server, called by Lizmap or by another application.
+
 The plugin:
 
 * uses the **elevation properties** of the layers set in QGIS Desktop (band, Z scale and

@@ -53,6 +53,12 @@ Several layers in several times
 same points. A client can thus request the project layers first (fast), then Copernicus
 (slower) with ``SAMPLES`` = number of points of the first answer, and superpose the curves.
 
+.. figure:: ../_static/img/two_steps_en.png
+   :alt: The project layers are shown first; Copernicus follows, computed at the same points
+   :width: 100%
+
+   The project layers are shown first; Copernicus follows, computed at the same points.
+
 Good to know from a browser
 ---------------------------
 

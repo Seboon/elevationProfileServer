@@ -56,6 +56,12 @@ les mêmes points. Un client peut ainsi demander d'abord les couches du projet (
 Copernicus (plus lent) avec ``SAMPLES`` = nombre de points de la première réponse, et
 superposer les courbes.
 
+.. figure:: ../_static/img/two_steps_fr.png
+   :alt: Les couches du projet s'affichent d'abord ; Copernicus suit, calculé aux mêmes points
+   :width: 100%
+
+   Les couches du projet s'affichent d'abord ; Copernicus suit, calculé aux mêmes points.
+
 À savoir depuis un navigateur
 -----------------------------
 

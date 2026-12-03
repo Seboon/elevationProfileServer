@@ -104,6 +104,12 @@ GetElevationProfile
 * ``SAMPLES`` sets the number of points (at least 2): for the same line, the same number
   gives exactly the same points.
 
+.. figure:: ../_static/img/sampling_en.png
+   :alt: All the layers are sampled at the same points of the line: their curves are exactly superposed
+   :width: 100%
+
+   All the layers are sampled at the same points of the line: their curves are exactly superposed.
+
 Answer ``200``, ``application/json``:
 
 .. code-block:: json

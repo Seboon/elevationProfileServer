@@ -105,6 +105,12 @@ GetElevationProfile
 * ``SAMPLES`` impose le nombre de points (au moins 2) : pour la même ligne, le même nombre
   donne exactement les mêmes points.
 
+.. figure:: ../_static/img/sampling_fr.png
+   :alt: Toutes les couches sont échantillonnées aux mêmes points de la ligne : leurs courbes se superposent exactement
+   :width: 100%
+
+   Toutes les couches sont échantillonnées aux mêmes points de la ligne : leurs courbes se superposent exactement.
+
 Réponse ``200``, ``application/json`` :
 
 .. code-block:: json
