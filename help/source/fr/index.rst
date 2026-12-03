@@ -32,6 +32,23 @@ C'est un plugin serveur : il n'ajoute rien à QGIS Desktop. Il a été écrit po
 **Lizmap Web Client**, mais il peut servir à n'importe quel WebSIG qui s'appuie sur QGIS
 Server.
 
+Pourquoi ce plugin ?
+--------------------
+
+* **Pas d'import en base** : les MNT sont lus directement dans le projet QGIS, dans leur format
+  d'origine (GeoTIFF, COG, VRT, tout raster GDAL). Pas de ``raster2pgsql``, pas de tables raster
+  PostGIS, pas de fonctions SQL.
+* **Les réglages de QGIS Desktop** : bande, échelle et décalage Z, représentation et couleurs du
+  profil sont repris des propriétés d'élévation des couches.
+* **Plusieurs MNT comparés** aux mêmes points, au pas du MNT le plus fin, plus **Copernicus
+  GLO-30** dans le monde entier, sans compte ni clé d'API.
+* **Des polylignes** d'autant de sommets que nécessaire, avec des distances exactes (planes ou
+  ellipsoïdales).
+* **Les droits** de QGIS Server et de Lizmap s'appliquent ; les couches exclues du WMS ne sont
+  jamais exposées.
+* **Une API simple** (deux requêtes, JSON), utilisable par Lizmap comme par tout autre WebSIG,
+  avec QGIS Server 3.34 à 4.x.
+
 Par où commencer ?
 ------------------
 

@@ -31,6 +31,22 @@ The plugin:
 It is a server plugin: it adds nothing to QGIS Desktop. It was written for **Lizmap Web
 Client**, but any WebGIS built on QGIS Server can use it.
 
+Why this plugin?
+----------------
+
+* **No database import**: the DEMs are read directly from the QGIS project, in their original
+  format (GeoTIFF, COG, VRT, any GDAL raster). No ``raster2pgsql``, no PostGIS raster tables, no
+  SQL functions.
+* **The settings of QGIS Desktop**: band, Z scale and offset, profile representation and colours
+  come from the elevation properties of the layers.
+* **Several DEMs compared** at the same points, at the step of the finest DEM, plus **Copernicus
+  GLO-30** worldwide, with no account nor API key.
+* **Polylines** with as many vertices as needed, with exact distances (planar or ellipsoidal).
+* **The rights** of QGIS Server and Lizmap apply; the layers excluded from the WMS are never
+  exposed.
+* **A simple API** (two requests, JSON), usable by Lizmap as by any other WebGIS, with QGIS
+  Server 3.34 to 4.x.
+
 Where to start?
 ---------------
 
