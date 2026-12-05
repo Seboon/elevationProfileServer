@@ -15,6 +15,7 @@ tracker=https://github.com/Seboon/elevationProfileServer/issues
 repository=https://github.com/Seboon/elevationProfileServer
 homepage=https://seboon.github.io/elevationProfileServer/
 category=Server
+tags=server,qgis server,elevation,profile,elevation profile,dem,dtm,dsm,copernicus,lidar,lizmap,webgis,wms,web
 icon=icon.png
 experimental=False
 changelog=
